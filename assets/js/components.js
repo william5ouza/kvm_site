@@ -34,7 +34,7 @@ const SITE_HEADER = `
       <div class="flex justify-between items-center h-20">
 
         <!-- CLICKABLE BRAND LOGO (Returns to Home) -->
-        <a href="index.html" class="flex items-center gap-3 text-left group focus:outline-none" aria-label="KVM Business Home">
+        <a href="index.html" class="flex items-center gap-3 text-left group focus:outline-none" aria-label="KVM Properties Services Home">
           <div class="flex flex-col">
             <div class="flex items-center">
               <svg class="h-10 sm:h-11 w-auto" viewBox="0 0 210 68" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -107,7 +107,7 @@ const SITE_FOOTER = `
         <div>
           <a href="index.html" class="text-left focus:outline-none mb-4 block">
             <span class="font-display font-extrabold text-2xl tracking-tight text-kvm-yellow italic">Kvm</span>
-            <span class="font-display font-extrabold text-xl tracking-wider text-white ml-1">BUSINESS</span>
+            <span class="font-display font-extrabold text-base tracking-wider text-white ml-1">PROPERTIES SERVICES</span>
             <span class="block text-[10px] tracking-[0.2em] text-gray-400 uppercase mt-0.5">Residential & Commercial Maintenance</span>
           </a>
           <p class="text-sm text-gray-400 leading-relaxed mb-4">
@@ -115,7 +115,7 @@ const SITE_FOOTER = `
           </p>
           <div class="inline-flex items-center gap-1.5 text-xs font-bold text-kvm-yellow">
             <i data-lucide="star" class="w-4 h-4 fill-kvm-yellow"></i>
-            <span>5.0 Rating (17 Five-Star Google Reviews)</span>
+            <span>5.0 Rating (<span data-review-count>22</span> Five-Star Google Reviews)</span>
           </div>
         </div>
 
@@ -157,7 +157,7 @@ const SITE_FOOTER = `
       </div>
 
       <div class="mt-12 pt-8 border-t border-neutral-800 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500 gap-4">
-        <p>&copy; 2026 KVM Business (kvmbusiness.com). All rights reserved. Practical Solutions. Professional Results.</p>
+        <p>&copy; 2026 KVM Properties Services (kvmbusiness.com). All rights reserved. Practical Solutions. Professional Results.</p>
         <p>Serving Residential & Commercial Properties in Ireland.</p>
       </div>
     </div>
@@ -191,7 +191,7 @@ const SITE_EXTRAS = `
       </div>
       <div class="text-sm text-gray-600 space-y-3 leading-relaxed max-h-80 overflow-y-auto pr-1">
         <p>
-          <strong>Data Controller:</strong> KVM Business (kvmbusiness.com), operating across Dublin, Wicklow, Meath, and Kildare, Ireland.
+          <strong>Data Controller:</strong> KVM Properties Services (kvmbusiness.com), operating across Dublin, Wicklow, Meath, and Kildare, Ireland.
         </p>
         <p>
           <strong>How We Use Your Information:</strong> When you submit a quote request or contact form, we collect your name, phone number, email address, property location/Eircode, job description, and any photos you voluntarily upload. This data is used strictly to assess your maintenance request, provide an accurate quotation, and schedule service delivery.

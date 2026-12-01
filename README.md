@@ -1,4 +1,4 @@
-# KVM Business website
+# KVM Properties Services website
 
 Static multi-page site (Tailwind CDN, no build step).
 
@@ -15,3 +15,6 @@ Static multi-page site (Tailwind CDN, no build step).
 2. Repo Settings → Pages → Source: "Deploy from a branch" → `main` / `(root)`.
 3. Custom domain: add it under Settings → Pages (this creates a `CNAME` file), then point DNS at GitHub.
 4. `sitemap.xml` and `robots.txt` assume `https://kvmbusiness.com`; edit if the URL differs.
+
+## Reviews
+Set `GOOGLE_REVIEWS_URL` and `GOOGLE_REVIEW_COUNT` at the top of `assets/js/main.js`.

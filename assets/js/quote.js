@@ -59,7 +59,7 @@ async function handleQuoteSubmit(e) {
 
   try {
     const formData = new FormData(form);
-    formData.set('_subject', `New Quote Request from ${name || 'Website Visitor'} — KVM Business`);
+    formData.set('_subject', `New Quote Request from ${name || 'Website Visitor'} — KVM Properties Services`);
 
     const response = await fetch(FORMSPREE_ENDPOINT, {
       method: 'POST',
