@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Services | KVM Business Property Maintenance Ireland</title>
+  <meta name="description" content="Full catalogue of handyman and property maintenance services: painting, plumbing, electrical, carpentry, doors, windows and more." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS + theme -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="services" class="antialiased selection:bg-kvm-yellow selection:text-kvm-black pb-16 lg:pb-0">
+
+  <div id="site-header"></div>
+
+  <main class="view-section">
+      <div class="bg-kvm-black text-white py-16 border-b border-neutral-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-kvm-yellow">Service Directory</span>
+          <h1 class="text-3xl sm:text-5xl font-extrabold mt-2 mb-4">Property Maintenance & Handyman Services</h1>
+          <p class="text-gray-300 max-w-3xl text-base sm:text-lg">
+            Browse our full range of residential and commercial maintenance solutions across Dublin, Wicklow, Meath, and Kildare. Click any service to request a tailored quote.
+          </p>
+
+          <div class="mt-8 flex flex-col md:flex-row gap-4">
+            <div class="relative flex-1 max-w-md">
+              <i data-lucide="search" class="w-5 h-5 text-gray-400 absolute left-3.5 top-3.5"></i>
+              <input type="text" id="service-search" onkeyup="filterServicesList()" placeholder="Search services (e.g. painting, lock, TV mounting, leak)..." class="w-full bg-kvm-card border border-neutral-700 text-white rounded-xl pl-11 pr-4 py-3 text-sm focus:outline-none focus:border-kvm-yellow" />
+            </div>
+            <div class="flex flex-wrap gap-2" id="service-cat-tabs">
+              <button onclick="selectServiceCategory('all')" class="srv-tab active bg-kvm-yellow text-kvm-black px-3.5 py-2 rounded-lg text-xs font-bold">All Categories</button>
+              <button onclick="selectServiceCategory('general')" class="srv-tab bg-kvm-card text-gray-300 hover:text-white px-3.5 py-2 rounded-lg text-xs font-bold">General</button>
+              <button onclick="selectServiceCategory('painting')" class="srv-tab bg-kvm-card text-gray-300 hover:text-white px-3.5 py-2 rounded-lg text-xs font-bold">Painting</button>
+              <button onclick="selectServiceCategory('carpentry')" class="srv-tab bg-kvm-card text-gray-300 hover:text-white px-3.5 py-2 rounded-lg text-xs font-bold">Carpentry & Assembly</button>
+              <button onclick="selectServiceCategory('doors')" class="srv-tab bg-kvm-card text-gray-300 hover:text-white px-3.5 py-2 rounded-lg text-xs font-bold">Doors & Windows</button>
+              <button onclick="selectServiceCategory('plumbing')" class="srv-tab bg-kvm-card text-gray-300 hover:text-white px-3.5 py-2 rounded-lg text-xs font-bold">Plumbing</button>
+              <button onclick="selectServiceCategory('electrical')" class="srv-tab bg-kvm-card text-gray-300 hover:text-white px-3.5 py-2 rounded-lg text-xs font-bold">Electrical</button>
+              <button onclick="selectServiceCategory('finishing')" class="srv-tab bg-kvm-card text-gray-300 hover:text-white px-3.5 py-2 rounded-lg text-xs font-bold">Walls & Floors</button>
+              <button onclick="selectServiceCategory('exterior')" class="srv-tab bg-kvm-card text-gray-300 hover:text-white px-3.5 py-2 rounded-lg text-xs font-bold">Exterior</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-10" id="services-catalog-container">
+        <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="general">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="wrench" class="w-6 h-6"></i></div>
+            <div>
+              <h2 class="text-2xl font-extrabold text-kvm-black">General Maintenance</h2>
+              <p class="text-xs text-gray-500">Day-to-day property repairs, inspections & handyman support</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">General Handyman Services</span>
+              <a href="quote.html?service=General%20Property%20Maintenance%20%2F%20Handyman" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Property Repairs</span>
+              <a href="quote.html?service=General%20Property%20Maintenance%20%2F%20Handyman" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Preventive Maintenance</span>
+              <a href="quote.html?service=General%20Property%20Maintenance%20%2F%20Handyman" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Property Inspections</span>
+              <a href="quote.html?service=General%20Property%20Maintenance%20%2F%20Handyman" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">End of Tenancy Repairs</span>
+              <a href="quote.html?service=General%20Property%20Maintenance%20%2F%20Handyman" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">General Building Maintenance</span>
+              <a href="quote.html?service=General%20Property%20Maintenance%20%2F%20Handyman" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="painting">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="paint-roller" class="w-6 h-6"></i></div>
+            <div>
+              <h2 class="text-2xl font-extrabold text-kvm-black">Painting & Decorating</h2>
+              <p class="text-xs text-gray-500">Clean interior & exterior painting, wall preparation and touch-ups</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Interior Painting</span>
+              <a href="quote.html?service=Painting%20%26%20Decorating" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Exterior Painting</span>
+              <a href="quote.html?service=Painting%20%26%20Decorating" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Wall Preparation</span>
+              <a href="quote.html?service=Painting%20%26%20Decorating" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Minor Plaster Repairs</span>
+              <a href="quote.html?service=Painting%20%26%20Decorating" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Touch-Ups & Refresh</span>
+              <a href="quote.html?service=Painting%20%26%20Decorating" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Commercial Painting</span>
+              <a href="quote.html?service=Painting%20%26%20Decorating" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="carpentry">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="hammer" class="w-6 h-6"></i></div>
+            <div>
+              <h2 class="text-2xl font-extrabold text-kvm-black">Carpentry & Installations</h2>
+              <p class="text-xs text-gray-500">Furniture assembly, mounting, panelling, and interior woodwork</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">Furniture Assembly</span>
+              <a href="quote.html?service=Carpentry%20%26%20Furniture%20Assembly" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">TV Mounting</span>
+              <a href="quote.html?service=Carpentry%20%26%20Furniture%20Assembly" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">Shelving Installation</span>
+              <a href="quote.html?service=Carpentry%20%26%20Furniture%20Assembly" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">Curtain & Blind Fitting</span>
+              <a href="quote.html?service=Carpentry%20%26%20Furniture%20Assembly" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">Picture & Mirror Hanging</span>
+              <a href="quote.html?service=Carpentry%20%26%20Furniture%20Assembly" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">Wall Panelling</span>
+              <a href="quote.html?service=Carpentry%20%26%20Furniture%20Assembly" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">Skirting Boards</span>
+              <a href="quote.html?service=Carpentry%20%26%20Furniture%20Assembly" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">Minor Carpentry Repairs</span>
+              <a href="quote.html?service=Carpentry%20%26%20Furniture%20Assembly" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="doors">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="door-open" class="w-6 h-6"></i></div>
+            <div>
+              <h2 class="text-2xl font-extrabold text-kvm-black">Doors & Windows</h2>
+              <p class="text-xs text-gray-500">Adjustments, hardware, locks, and draught sealing</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Door Repairs & Alignment</span>
+              <a href="quote.html?service=Doors%20%26%20Windows" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Window Repairs & Hinges</span>
+              <a href="quote.html?service=Doors%20%26%20Windows" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Hinges & Handles Replacement</span>
+              <a href="quote.html?service=Doors%20%26%20Windows" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Lock Replacement</span>
+              <a href="quote.html?service=Doors%20%26%20Windows" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Draught Sealing</span>
+              <a href="quote.html?service=Doors%20%26%20Windows" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="plumbing">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="droplets" class="w-6 h-6"></i></div>
+            <div>
+              <h2 class="text-2xl font-extrabold text-kvm-black">Plumbing Repairs</h2>
+              <p class="text-xs text-gray-500">Minor plumbing maintenance, taps, toilets, and silicone sealing</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Minor Plumbing Repairs</span>
+              <a href="quote.html?service=Plumbing%20Repairs" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Tap Replacement</span>
+              <a href="quote.html?service=Plumbing%20Repairs" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Toilet Repairs & Flush Mechanisms</span>
+              <a href="quote.html?service=Plumbing%20Repairs" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Leak Investigation</span>
+              <a href="quote.html?service=Plumbing%20Repairs" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Silicone & Bathroom Sealing</span>
+              <a href="quote.html?service=Plumbing%20Repairs" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
+              <span class="font-semibold text-sm text-gray-900">Minor Drainage Issues</span>
+              <a href="quote.html?service=Plumbing%20Repairs" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="electrical">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+            <div class="flex items-center gap-3">
+              <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="zap" class="w-6 h-6"></i></div>
+              <div>
+                <h2 class="text-2xl font-extrabold text-kvm-black">Electrical Services</h2>
+                <p class="text-xs text-gray-500">Lighting, fittings, sockets, and fault diagnostics</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1.5 bg-amber-50 border border-amber-200 text-amber-900 text-xs font-medium px-3 py-1.5 rounded-lg">
+              <i data-lucide="info" class="w-4 h-4 text-kvm-orange shrink-0"></i>
+              Regulated electrical works are carried out by appropriately registered & qualified professionals as required under Irish regulations.
+            </span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">Light Fixture Installation</span>
+              <a href="quote.html?service=Electrical%20Services" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">Socket & Switch Replacement</span>
+              <a href="quote.html?service=Electrical%20Services" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">Electrical Fault Investigation</span>
+              <a href="quote.html?service=Electrical%20Services" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+            <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
+              <span class="font-semibold text-sm text-gray-900">Minor Electrical Repairs</span>
+              <a href="quote.html?service=Electrical%20Services" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="finishing">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="layout-grid" class="w-6 h-6"></i></div>
+              <div>
+                <h2 class="text-xl font-extrabold text-kvm-black">Walls, Floors & Finishing</h2>
+                <p class="text-xs text-gray-500">Plasterboard, tiling, flooring & caulking</p>
+              </div>
+            </div>
+            <div class="space-y-3">
+              <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
+                <span class="font-semibold text-sm text-gray-900">Drywall / Plasterboard Repairs</span>
+                <a href="quote.html?service=Walls%2C%20Floors%20%26%20Finishing" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</a>
+              </div>
+              <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
+                <span class="font-semibold text-sm text-gray-900">Minor Flooring & Tile Repairs</span>
+                <a href="quote.html?service=Walls%2C%20Floors%20%26%20Finishing" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</a>
+              </div>
+              <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
+                <span class="font-semibold text-sm text-gray-900">Silicone & Caulking</span>
+                <a href="quote.html?service=Walls%2C%20Floors%20%26%20Finishing" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="exterior">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="trees" class="w-6 h-6"></i></div>
+              <div>
+                <h2 class="text-xl font-extrabold text-kvm-black">Exterior Maintenance</h2>
+                <p class="text-xs text-gray-500">Fences, gates, decking, gutters & exterior upkeep</p>
+              </div>
+            </div>
+            <div class="space-y-3">
+              <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
+                <span class="font-semibold text-sm text-gray-900">Fence, Gate & Deck Repairs</span>
+                <a href="quote.html?service=Exterior%20Maintenance" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</a>
+              </div>
+              <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
+                <span class="font-semibold text-sm text-gray-900">Gutter Cleaning & Exterior Repairs</span>
+                <a href="quote.html?service=Exterior%20Maintenance" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</a>
+              </div>
+              <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
+                <span class="font-semibold text-sm text-gray-900">Pressure Washing (via vetted partners)</span>
+                <a href="quote.html?service=Exterior%20Maintenance" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="site-extras"></div>
+
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/services.js"></script>
+</body>
+</html>
